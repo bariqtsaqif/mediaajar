@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operasi Hitung Bilangan Bulat – Media Pembelajaran Matematika Interaktif</title>
+  <link rel="icon" href="assets/icons/favicon.svg">
+  <!-- Font dimuat bila terhubung internet; saat offline otomatis memakai font sistem -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage" aria-label="Media Pembelajaran Interaktif Operasi Hitung Bilangan Bulat">
+    <div class="progress-track" aria-hidden="true"><div class="bar" id="progressBar"></div></div>
+
+    <!-- ==================== SLIDE 1: HALAMAN PEMBUKA ==================== -->
+    <section class="slide dark cover active" id="s1" data-section="Pembuka">
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="floaters" aria-hidden="true"></div>
+
+      <div class="cover-top">
+        <div class="cv-main">
+          <div class="eyebrow pop" style="--i:0">
+            <span class="dot"></span> BAB 2 · BAHAN AJAR MATEMATIKA
+          </div>
+          <h1 class="pop" style="--i:1">OPERASI HITUNG<br><span class="grad-text">BILANGAN BULAT</span></h1>
+          <p class="sub pop" style="--i:2">Media Pembelajaran Matematika Interaktif</p>
+
+          <div class="tags pop" style="--i:3">
+            <span>📘 Matematika SMP/MTs Kelas VII</span>
+            <span>🎯 Fase D</span>
+            <span>📅 Semester Ganjil</span>
+          </div>
+
+          <div class="cta-row pop" style="--i:4">
+            <button class="cta" data-go="2">MULAI PEMBELAJARAN <span aria-hidden="true">→</span></button>
+            <button class="btn ghost" data-go="3">◎ Peta Konsep</button>
+          </div>
+        </div>
+
+        <aside class="team card glass pop" style="--i:2" aria-label="Identitas Kelompok">
+          <div class="team-head">
+            <span class="badge-gold">Kelompok 2</span>
+            <small>Pendidikan Matematika · STKIP PGRI Pacitan</small>
+          </div>
+          <h3>Tim Penyusun</h3>
+          <ol>
+            <li>Febriana Astiyaningrum</li>
+            <li>Nawa Yanti Yuliana</li>
+            <li>Aulia Intan Anggraini</li>
+            <li>Bariq Tsaqif</li>
+            <li>Mariska Aulia Hanun</li>
+          </ol>
+          <div class="team-foot">
+            <span>13 Slide Interaktif</span>
+            <span>•</span>
+            <span>Simulasi &amp; Kuis</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="cover-nl-wrap pop" style="--i:4">
+        <div class="cover-nl-bar">
+          <span class="nl-tag neg">← Bilangan Negatif</span>
+          <span class="nl-live" id="heroInfo">Klik angka pada garis bilangan untuk mengenali jenis bilangannya</span>
+          <span class="nl-tag pos">Bilangan Positif →</span>
+        </div>
+        <div class="hero-nl" id="heroNl"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 2: TUJUAN PEMBELAJARAN ==================== -->
+    <section class="slide light" id="s2" data-section="Orientasi" style="--ac:var(--blue)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">✓</div>
+        <div>
+          <h2>Tujuan Pembelajaran</h2>
+          <p>Klik setiap kartu tujuan untuk melihat fokus materi dan tombol cepat ke topiknya</p>
+        </div>
+        <div class="pill-meta" id="goalCounter">0 / 5 Tujuan Dipilih</div>
+      </div>
+      <div class="goals-grid" id="goals"></div>
+    </section>
+
+    <!-- ==================== SLIDE 3: PETA KONSEP ==================== -->
+    <section class="slide dark" id="s3" data-section="Navigasi Materi">
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="hd">
+        <div class="ic" aria-hidden="true">◎</div>
+        <div>
+          <h2>Peta Konsep</h2>
+          <p>Arahkan kursor untuk pratinjau singkat, atau klik cabang untuk langsung menuju materinya</p>
+        </div>
+        <div class="hd-actions">
+          <button class="btn sm ghost" data-go="11">★ Rangkuman</button>
+          <button class="btn sm" data-go="12">✦ Kuis Interaktif</button>
+        </div>
+      </div>
+      <div class="cm" id="cm"></div>
+      <div class="cm-preview" id="cmPreview">
+        <span class="cm-badge">Info Cabang</span>
+        <span id="cmPreviewText">Pilih salah satu dari 7 cabang utama di atas untuk memulai eksplorasi materi BAB 2.</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: GAMBARAN UMUM MATERI ==================== -->
+    <section class="slide light" id="s4" data-section="Gambaran Umum" style="--ac:var(--teal)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">🌡</div>
+        <div>
+          <h2>Gambaran Umum Materi</h2>
+          <p>Konsep bilangan bulat (positif, nol, negatif) dan penerapannya dalam kehidupan sehari-hari</p>
+        </div>
+        <div class="pill-meta">ℤ = {…, −2, −1, 0, 1, 2, …}</div>
+      </div>
+
+      <div class="s4-grid">
+        <!-- Kolom 1: Pengertian & 4 Konteks -->
+        <div class="col s4-left">
+          <div class="card pop" style="--i:0">
+            <p class="lead"><strong>Bilangan bulat</strong> terdiri atas bilangan <span class="txt-neg">negatif</span>, <strong>nol (0)</strong>, dan bilangan <span class="txt-pos">positif</span>. Bilangan ini digunakan untuk menyatakan berbagai keadaan nyata.</p>
+          </div>
+
+          <div class="apps" id="ctxCards"></div>
+
+          <div class="card ctx-detail pop" style="--i:3" id="ctxDetail"></div>
+        </div>
+
+        <!-- Kolom 2: Termometer Visual Animasi -->
+        <div class="card pop thermo" style="--i:1">
+          <div class="thermo-tabs">
+            <button class="mini-tab active" data-tmode="pagi">Pagi (−3°C)</button>
+            <button class="mini-tab" data-tmode="malam">Malam (2°C)</button>
+          </div>
+          <svg viewBox="0 0 180 285" class="thermo-svg" aria-label="Ilustrasi termometer perubahan suhu">
+            <defs>
+              <linearGradient id="mercWarm" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0%" stop-color="#F59E0B"/>
+                <stop offset="100%" stop-color="#EF4444"/>
+              </linearGradient>
+              <linearGradient id="mercCold" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0%" stop-color="#2563EB"/>
+                <stop offset="100%" stop-color="#38BDF8"/>
+              </linearGradient>
+            </defs>
+            <!-- Tabung -->
+            <rect x="72" y="16" width="36" height="222" rx="18" fill="#E8F1FC" stroke="#0B1F45" stroke-width="3"/>
+            <!-- Skala -->
+            <g stroke="#64748B" stroke-width="2">
+              <line x1="112" y1="36" x2="126" y2="36"/>
+              <line x1="112" y1="68" x2="122" y2="68"/>
+              <line x1="112" y1="100" x2="122" y2="100"/>
+              <line x1="112" y1="132" x2="132" y2="132" stroke="#0B1F45" stroke-width="2.5"/>
+              <line x1="112" y1="164" x2="122" y2="164"/>
+              <line x1="112" y1="196" x2="122" y2="196"/>
+              <line x1="112" y1="228" x2="126" y2="228"/>
+            </g>
+            <g font-size="13" font-weight="700" fill="#0B1F45">
+              <text x="132" y="40">+5°C</text>
+              <text x="136" y="136">0°C</text>
+              <text x="132" y="232">−5°C</text>
+            </g>
+            <!-- Raksa dinamis -->
+            <rect id="thermoBar" x="79" y="88" width="22" height="156" rx="11" fill="url(#mercWarm)"/>
+            <circle id="thermoBulb" cx="90" cy="252" r="24" fill="#EF4444" stroke="#0B1F45" stroke-width="3"/>
+            <!-- Penanda Awal & Akhir -->
+            <g id="thermoMarkerStart">
+              <rect x="6" y="176" width="58" height="24" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+              <text x="35" y="192" text-anchor="middle" font-size="12" font-weight="800" fill="#B45309">−3°C</text>
+            </g>
+            <g id="thermoMarkerEnd">
+              <rect x="6" y="76" width="58" height="24" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+              <text x="35" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#0F766E">+2°C</text>
+            </g>
+          </svg>
+          <div class="thermo-caption" id="thermoCaption">
+            <span class="tc-step">Pagi: −3°C, lalu naik 5°C</span>
+            <b class="eq mono">−3 + 5 = 2°C</b>
+          </div>
+        </div>
+
+        <!-- Kolom 3: Pertanyaan Pemantik -->
+        <div class="card pop askbox" style="--i:2">
+          <div class="ask-badge">💡 Pertanyaan Pemantik</div>
+          <h3>Ayo Berpikir!</h3>
+          <p class="ask-q">“Jika suhu awal sebuah ruangan <b>−3°C</b> kemudian naik <b>5°C</b>, berapakah suhu akhirnya?”</p>
+          <button class="btn full" id="b4">👁 Lihat Jawaban &amp; Penjelasan</button>
+          <div class="reveal" id="r4">
+            <div class="ans-box">
+              <span class="ans-lbl">Model &amp; Jawaban</span>
+              <b class="eq mono">−3 + 5 = 2°C</b>
+              <p>Dimulai dari <b>−3°C</b>, kenaikan <b>5°C</b> berarti bergerak <b>5 satuan ke atas (kanan)</b> melewati 0°C hingga mencapai <b>2°C</b>.</p>
+            </div>
+          </div>
+
+          <div class="bonus-q">
+            <p><b>Tantangan Tambahan:</b> Jika ruangan bersuhu <b>2°C</b> lalu turun <b>4°C</b>, apakah suhu akhirnya positif atau negatif?</p>
+            <button class="btn sm alt" id="b4Bonus">Lihat Penjelasan</button>
+            <div class="reveal" id="r4Bonus">
+              <div class="ans-box warn-soft">
+                <b class="mono">2 − 4 = 2 + (−4) = −2°C</b>
+                <p>Menjadi <b>negatif (−2°C)</b> karena turun melewati 0°C sejauh 2 satuan di bawah nol.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 5: PENJUMLAHAN BILANGAN BULAT ==================== -->
+    <section class="slide light" id="s5" data-section="Operasi Hitung" style="--ac:var(--blue)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">＋</div>
+        <div>
+          <h2>Penjumlahan Bilangan Bulat</h2>
+          <p>Menggabungkan dua bilangan atau lebih — positif bergerak ke kanan, negatif bergerak ke kiri</p>
+        </div>
+        <div class="pill-meta">Simulasi Garis Bilangan</div>
+      </div>
+
+      <div class="s5-grid">
+        <!-- Aturan 4 Kombinasi -->
+        <div class="col s5-rules">
+          <div class="card rule pop" style="--i:0;--b:var(--teal)">
+            <div class="rule-head"><b>1. Positif + Positif</b><button class="try-chip" data-ab="6,4">Coba: 6 + 4 ▶</button></div>
+            <p>Jumlahkan nilainya dan hasilnya <b>positif</b>. Contoh: <span class="mono">6 + 4 = 10</span>.</p>
+          </div>
+          <div class="card rule pop" style="--i:1;--b:var(--amber)">
+            <div class="rule-head"><b>2. Negatif + Negatif</b><button class="try-chip" data-ab="-6,-4">Coba: (−6) + (−4) ▶</button></div>
+            <p>Jumlahkan nilai mutlaknya dan beri tanda <b>negatif</b>. Contoh: <span class="mono">(−6) + (−4) = −10</span>.</p>
+          </div>
+          <div class="card rule pop" style="--i:2;--b:var(--blue)">
+            <div class="rule-head"><b>3. Positif + Negatif</b><button class="try-chip" data-ab="8,-3">Coba: 8 + (−3) ▶</button></div>
+            <p>Kurangkan nilai mutlak kecil dari besar; tanda mengikuti yang lebih besar. Contoh: <span class="mono">8 + (−3) = 5</span>.</p>
+          </div>
+          <div class="card rule pop" style="--i:3;--b:#6366F1">
+            <div class="rule-head"><b>4. Negatif + Positif</b><button class="try-chip" data-ab="-8,3">Coba: (−8) + 3 ▶</button></div>
+            <p>Kurangkan nilai mutlak kecil dari besar; tanda mengikuti yang lebih besar. Contoh: <span class="mono">(−8) + 3 = −5</span>.</p>
+          </div>
+        </div>
+
+        <!-- Lab Garis Bilangan Interaktif -->
+        <div class="card pop nl-lab" style="--i:1">
+          <div class="lab-head">
+            <div>
+              <h3>Lab Garis Bilangan Interaktif</h3>
+              <p class="muted">Ubah nilai <b>a</b> (posisi awal) dan <b>b</b> (langkah gerak), lalu tekan <b>Jalankan</b>.</p>
+            </div>
+            <div class="preset-row">
+              <button class="preset active" data-ab="-2,5">−2 + 5</button>
+              <button class="preset" data-ab="6,4">6 + 4</button>
+              <button class="preset" data-ab="-6,-4">−6 + (−4)</button>
+              <button class="preset" data-ab="8,-3">8 + (−3)</button>
+              <button class="preset" data-ab="-8,3">−8 + 3</button>
+            </div>
+          </div>
+
+          <div class="nl-controls">
+            <div class="stepper">
+              <label for="a5">Nilai a (awal)</label>
+              <div class="step-box">
+                <button type="button" class="st-btn" data-step="a5,-1" aria-label="Kurangi a">−</button>
+                <input type="number" id="a5" value="-2" min="-10" max="10">
+                <button type="button" class="st-btn" data-step="a5,1" aria-label="Tambah a">+</button>
+              </div>
+            </div>
+            <div class="op-sign">＋</div>
+            <div class="stepper">
+              <label for="b5">Nilai b (langkah)</label>
+              <div class="step-box">
+                <button type="button" class="st-btn" data-step="b5,-1" aria-label="Kurangi b">−</button>
+                <input type="number" id="b5" value="5" min="-10" max="10">
+                <button type="button" class="st-btn" data-step="b5,1" aria-label="Tambah b">+</button>
+              </div>
+            </div>
+            <div class="ctrl-btns">
+              <button class="btn" id="go5">▶ Jalankan</button>
+              <button class="btn sm ghost-dark" id="reset5">↺ Reset</button>
+            </div>
+          </div>
+
+          <div class="nl-legend">
+            <span><i class="lg-dot start"></i> Posisi awal (a)</span>
+            <span><i class="lg-dot pos"></i> Gerak ke kanan (+ positif)</span>
+            <span><i class="lg-dot neg"></i> Gerak ke kiri (− negatif)</span>
+          </div>
+
+          <div class="nl-canvas-wrap">
+            <svg class="nl-arc-svg" id="nl5Arc" viewBox="0 0 640 76" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <div id="nl5"></div>
+          </div>
+
+          <div class="nl-result-box" id="res5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: PENGURANGAN BILANGAN BULAT ==================== -->
+    <section class="slide light" id="s6" data-section="Operasi Hitung" style="--ac:var(--teal)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">−</div>
+        <div>
+          <h2>Pengurangan Bilangan Bulat</h2>
+          <p>Menentukan selisih dua bilangan melalui penjumlahan dengan lawan bilangan pengurang</p>
+        </div>
+        <div class="pill-meta">Ubah ke Penjumlahan Lawan</div>
+      </div>
+
+      <div class="s6-top">
+        <div class="card pop" style="--i:0;flex:1.1">
+          <p class="lead"><strong>Konsep Utama:</strong> Mengurangi bilangan positif berarti menambah lawannya yang <span class="txt-neg">negatif</span>, sedangkan mengurangi bilangan negatif berarti menambah bilangan <span class="txt-pos">positif</span>.</p>
+        </div>
+        <div class="card pop fm" style="--i:1;flex:1">
+          <div class="fm-item"><small>Kurang positif</small><span class="mono">a − b = a + (−b)</span></div>
+          <div class="fm-div"></div>
+          <div class="fm-item"><small>Kurang negatif</small><span class="mono">a − (−b) = a + b</span></div>
+        </div>
+      </div>
+
+      <div class="grid4" id="ex6"></div>
+
+      <!-- Visualizer Interaktif Perubahan Tanda -->
+      <div class="card pop sub-sim" style="--i:4">
+        <div class="sub-sim-left">
+          <span class="ask-badge">⚡ Visual Perubahan Tanda</span>
+          <div class="sub-inputs">
+            <label>a = <input type="number" id="a6" value="7" min="-20" max="20"></label>
+            <span class="big-minus">−</span>
+            <label>b = <input type="number" id="b6" value="-4" min="-20" max="20"></label>
+            <button class="btn sm" id="btnSubFlip">Ubah Tanda ⚡</button>
+          </div>
+        </div>
+        <div class="sub-pipeline" id="subPipe"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: PERKALIAN BILANGAN BULAT ==================== -->
+    <section class="slide light" id="s7" data-section="Operasi Hitung" style="--ac:var(--amber)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">×</div>
+        <div>
+          <h2>Perkalian Bilangan Bulat</h2>
+          <p>Penjumlahan berulang atau penskalaan — perhatikan aturan tanda kedua bilangan</p>
+        </div>
+        <div class="pill-meta">Tanda Sama (+) · Berbeda (−)</div>
+      </div>
+
+      <div class="s7-grid">
+        <!-- Kiri: Konsep & Tabel Aturan Tanda -->
+        <div class="col s7-left">
+          <div class="card pop concept-mul" style="--i:0">
+            <div class="cmul-text">
+              <h3>Penjumlahan Berulang</h3>
+              <p>Contoh: <span class="mono">3 × 5</span> berarti menjumlahkan 5 sebanyak 3 kali.</p>
+            </div>
+            <div class="rep"><span>5</span><i>+</i><span>5</span><i>+</i><span>5</span><i>=</i><b class="mono">15</b></div>
+          </div>
+
+          <div class="card pop" style="--i:1" id="t7"></div>
+
+          <div class="rulebar pop" style="--i:2">
+            <div class="same">✔ Tanda sama → <b>Positif (+)</b></div>
+            <div class="diff">⚡ Tanda berbeda → <b>Negatif (−)</b></div>
+          </div>
+        </div>
+
+        <!-- Kanan: Kartu Interaktif Kombinasi Tanda + Mini Lab -->
+        <div class="col s7-right">
+          <div class="mul-cards-head">
+            <span>Klik kartu kombinasi tanda untuk melihat aturan &amp; contoh soal BAB 2:</span>
+          </div>
+          <div class="grid2 mul-cards" id="mulCards"></div>
+
+          <div class="card pop mul-lab" style="--i:3">
+            <div class="mlab-inputs">
+              <span class="mlab-tag">Coba Perkalian:</span>
+              <input type="number" id="a7" value="-3" min="-20" max="20" aria-label="Bilangan pertama">
+              <button class="flip-sign" id="flipA7" title="Ubah tanda bilangan pertama">±</button>
+              <span class="op-x">×</span>
+              <input type="number" id="b7" value="4" min="-20" max="20" aria-label="Bilangan kedua">
+              <button class="flip-sign" id="flipB7" title="Ubah tanda bilangan kedua">±</button>
+            </div>
+            <div class="mlab-out" id="mulOut"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 8: PEMBAGIAN BILANGAN BULAT ==================== -->
+    <section class="slide light" id="s8" data-section="Operasi Hitung" style="--ac:var(--blue)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">÷</div>
+        <div>
+          <h2>Pembagian Bilangan Bulat</h2>
+          <p>Kebalikan (invers) dari perkalian dengan aturan tanda yang sama</p>
+        </div>
+        <div class="pill-meta">Invers Perkalian</div>
+      </div>
+
+      <div class="s8-grid">
+        <!-- Kiri: Konsep, Tabel, Perhatian Khusus -->
+        <div class="col s8-left">
+          <div class="card pop" style="--i:0">
+            <p class="lead">Pembagian adalah kebalikan (<b>invers</b>) dari perkalian. Contoh: <b class="mono">30 : 5 = 6</b> karena <b class="mono">6 × 5 = 30</b>.</p>
+          </div>
+
+          <div class="card pop" style="--i:1" id="t8"></div>
+
+          <div class="warn-pair">
+            <div class="card warn pop" style="--i:2">
+              <b>⚠ Pembagian dengan Nol</b>
+              <p>Pembagian dengan nol <b>tidak terdefinisi</b> (contoh: <span class="mono">8 : 0</span>).</p>
+            </div>
+            <div class="card info-card pop" style="--i:3">
+              <b>ℹ Hasil Tidak Selalu Bulat</b>
+              <p>Hasil bagi dua bilangan bulat bisa berupa desimal. Contoh: <span class="mono">5 : 2 = 2,5</span>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kanan: Simulasi Pembagian Interaktif -->
+        <div class="card pop div-sim" style="--i:1">
+          <h3>Simulasi Operasi Pembagian</h3>
+          <p class="muted">Pilih contoh dari BAB 2 atau masukkan bilangan sendiri untuk menguji aturan tanda, invers perkalian, dan kasus khusus.</p>
+
+          <div class="preset-row div-presets">
+            <button class="preset active" data-div="24,6">24 : 6</button>
+            <button class="preset" data-div="24,-6">24 : (−6)</button>
+            <button class="preset" data-div="-24,6">(−24) : 6</button>
+            <button class="preset" data-div="-24,-6">(−24) : (−6)</button>
+            <button class="preset" data-div="5,2">5 : 2</button>
+            <button class="preset warn-p" data-div="8,0">8 : 0</button>
+          </div>
+
+          <div class="div-inputs">
+            <div class="stepper">
+              <label for="a8">Bilangan dibagi (a)</label>
+              <input type="number" id="a8" value="24" min="-200" max="200">
+            </div>
+            <span class="op-div">:</span>
+            <div class="stepper">
+              <label for="b8">Pembagi (b)</label>
+              <input type="number" id="b8" value="6" min="-50" max="50">
+            </div>
+            <button class="btn" id="run8">Hitung</button>
+          </div>
+
+          <div class="div-display" id="divOut"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 9: SIFAT-SIFAT OPERASI HITUNG ==================== -->
+    <section class="slide light" id="s9" data-section="Sifat Operasi" style="--ac:var(--teal)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">⇄</div>
+        <div>
+          <h2>Sifat-Sifat Operasi Hitung Bilangan Bulat</h2>
+          <p>Klik masing-masing kartu sifat untuk membuka penjelasan, langkah pembuktian, dan contoh</p>
+        </div>
+        <button class="btn sm ghost-dark" id="toggleAllProps">Buka Semua Kartu</button>
+      </div>
+
+      <div class="grid3 props-grid" id="props"></div>
+
+      <div class="card warn-proof pop" style="--i:3">
+        <div class="wp-main">
+          <div class="wp-icon">⚠</div>
+          <div>
+            <b>Perhatian Penting!</b> Pengurangan dan pembagian <u>tidak memiliki</u> sifat komutatif maupun asosiatif.
+            <span class="mono wp-inline">2 − 3 ≠ 3 − 2</span> dan <span class="mono wp-inline">8 : 2 ≠ 2 : 8</span>.
+          </div>
+          <button class="btn sm" id="btnProof9">Lihat Pembuktian</button>
+        </div>
+        <div class="reveal" id="proof9">
+          <div class="proof-grid">
+            <div class="proof-item">
+              <b>Pengurangan tidak komutatif:</b>
+              <span class="mono">2 − 3 = −1</span> sedangkan <span class="mono">3 − 2 = 1</span> → <b class="txt-neg">−1 ≠ 1</b>
+            </div>
+            <div class="proof-item">
+              <b>Pembagian tidak komutatif:</b>
+              <span class="mono">8 : 2 = 4</span> sedangkan <span class="mono">2 : 8 = 0,25</span> → <b class="txt-neg">4 ≠ 0,25</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 10: CONTOH SOAL DAN PEMBAHASAN ==================== -->
+    <section class="slide light" id="s10" data-section="Penerapan Kontekstual" style="--ac:var(--amber)">
+      <div class="hd">
+        <div class="ic" aria-hidden="true">✎</div>
+        <div>
+          <h2>Contoh Soal Kontekstual &amp; Pembahasan</h2>
+          <p>Pilih salah satu dari 4 permasalahan kehidupan sehari-hari sesuai BAB 2, lalu klik <b>Lihat Pembahasan</b></p>
+        </div>
+        <div class="pill-meta" id="csCounter">Soal 1 / 4</div>
+      </div>
+
+      <div class="cs-tabs" id="csTabs" role="tablist" aria-label="Pilih contoh soal"></div>
+      <div class="cs-stage" id="csStage"></div>
+    </section>
+
+    <!-- ==================== SLIDE 11: RANGKUMAN MATERI ==================== -->
+    <section class="slide dark" id="s11" data-section="Rangkuman">
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="hd">
+        <div class="ic" aria-hidden="true">★</div>
+        <div>
+          <h2>Rangkuman Materi</h2>
+          <p>Ringkasan konsep inti BAB 2 Operasi Hitung Bilangan Bulat sebelum mengerjakan kuis</p>
+        </div>
+        <div class="pill-meta dark-pill">7 Konsep Utama</div>
+      </div>
+      <div class="grid4s" id="sum"></div>
+    </section>
+
+    <!-- ==================== SLIDE 12: LATIHAN DAN KUIS INTERAKTIF ==================== -->
+    <section class="slide dark" id="s12" data-section="Evaluasi">
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="hd">
+        <div class="ic" aria-hidden="true">✦</div>
+        <div>
+          <h2>Latihan &amp; Kuis Interaktif</h2>
+          <p>Kerjakan 5 soal latihan BAB 2 · pilih jawaban yang paling tepat (shortcut keyboard: A–D)</p>
+        </div>
+        <div class="quiz-hud">
+          <div class="q-dots" id="qDots" aria-label="Indikator soal"></div>
+          <div class="score">Skor <b id="qs">0</b><span>/100</span></div>
+        </div>
+      </div>
+      <div id="qbox"></div>
+    </section>
+
+    <!-- ==================== SLIDE 13: PENUTUP ==================== -->
+    <section class="slide dark end" id="s13" data-section="Penutup">
+      <div class="bg-grid" aria-hidden="true"></div>
+      <div class="floaters" aria-hidden="true"></div>
+      <div class="end-badge pop" style="--i:0">BAB 2 · OPERASI HITUNG BILANGAN BULAT</div>
+      <h1 class="pop" style="--i:1">TERIMA KASIH</h1>
+      <p class="quote pop" style="--i:2">“Terus berlatih, karena matematika membantu kita berpikir logis dan memahami dunia di sekitar kita.”</p>
+      <div class="end-team pop" style="--i:3">
+        <b>Kelompok 2</b> · Febriana Astiyaningrum · Nawa Yanti Yuliana · Aulia Intan Anggraini · Bariq Tsaqif · Mariska Aulia Hanun
+      </div>
+      <div class="btns pop" style="--i:4">
+        <button class="btn" data-go="1">⌂ Kembali ke Beranda</button>
+        <button class="btn alt" data-go="3">◎ Peta Konsep</button>
+        <button class="btn ghost" id="again">↻ Ulangi Presentasi</button>
+      </div>
+    </section>
+
+    <!-- ==================== NAVIGATION DOCK ==================== -->
+    <nav class="nav" aria-label="Navigasi slide">
+      <button id="nMenu" title="Daftar slide (M)" aria-label="Daftar slide">☰</button>
+      <button id="nHome" title="Kembali ke Beranda (Home)" aria-label="Beranda">⌂</button>
+      <button id="nPrev" title="Slide sebelumnya (←)" aria-label="Sebelumnya">‹</button>
+      <button class="pg" id="nPg" title="Klik untuk membuka daftar slide">1 / 13</button>
+      <button id="nNext" title="Slide berikutnya (→)" aria-label="Berikutnya">›</button>
+      <button id="nFs" title="Mode layar penuh (F)" aria-label="Layar penuh">⛶</button>
+    </nav>
+
+    <!-- ==================== MODAL DAFTAR SLIDE ==================== -->
+    <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-labelledby="menuTitle">
+      <div class="mbox">
+        <div class="mbox-head">
+          <div>
+            <h3 id="menuTitle">Daftar Slide Pembelajaran</h3>
+            <p>BAB 2 – Operasi Hitung Bilangan Bulat (SMP/MTs Kelas VII · Fase D)</p>
+          </div>
+          <button class="close-x" id="mx" aria-label="Tutup menu">✕</button>
+        </div>
+        <div class="menu-grid" id="menuList"></div>
+        <div class="mbox-foot">
+          <span>Navigasi cepat: <kbd>←</kbd> <kbd>→</kbd> Pindah slide · <kbd>M</kbd> Menu · <kbd>F</kbd> Fullscreen · <kbd>Home</kbd> Beranda</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
